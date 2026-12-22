@@ -298,8 +298,8 @@
       const total = Number(grid.dataset.totalModels || 0);
       if (countEl) {
         countEl.textContent = q || activeFilter !== "all"
-          ? `Showing ${shown} of ${families.length} families · ${total} models in catalogue`
-          : `Showing ${families.length} families · ${total} models`;
+          ? `Showing ${shown} of ${cards.length} families · ${total} models in catalogue`
+          : `Showing ${cards.length} families · ${total} models`;
       }
       if (emptyEl) emptyEl.classList.toggle("is-hidden", shown !== 0);
     };

@@ -257,7 +257,7 @@ ${pageHead({
   lead: "Machines and instruments that keep industrial oil clean — from electrostatic cleaning and vacuum dehydration to magnetic separation and oil testing.",
   crumbs: [{ label: "Products" }],
 })}
-<div class="wrap" style="margin-top:-1.5rem;margin-bottom:2rem"><a class="btn btn--primary" href="assets/docs/ferrocare-catalogue.pdf" target="_blank" rel="noopener">Download full catalogue ${icons.arrow}</a></div>
+<div class="wrap" style="margin-top:2rem;margin-bottom:2rem"><a class="btn btn--primary" href="assets/docs/ferrocare-catalogue.pdf" target="_blank" rel="noopener">Download full catalogue ${icons.arrow}</a></div>
 
 <div class="filterbar">
   <div class="wrap filterbar__row">
