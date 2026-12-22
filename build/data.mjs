@@ -31,8 +31,8 @@ export const company = {
       "Maharashtra, India",
     ],
     addressShort: "Kondhwa Budruk, Pune – 411048, Maharashtra, India",
-    phoneDisplay: "+91 20 4603 3076",
-    phoneHref: "+912046033076",
+    phoneDisplay: "+91 96079 74281",
+    phoneHref: "+919607974281",
     landlineDisplay: "080 4603 3076",
     mobileDisplay: "+91 96079 74281",
     mobileHref: "+919607974281",
@@ -1592,6 +1592,7 @@ families[0].layout = {
   intro: [
     "Electrostatic Liquid Cleaner removes sub-micron contaminants, varnish, sludge and even bacteria in service oils.",
     "It maintains oil purity, enhances system efficiency and extends oil life.",
+    "It can also achieve oil cleanliness up to <strong>ISO 11/9/6</strong>.",
   ],
   views: [
     { img: "elc/elc-side.jpg", caption: "Side View" },
@@ -1645,7 +1646,7 @@ families[1].layout = {
   ],
   catalogue: "assets/docs/ferrocare-catalogue.pdf#page=2",
   keyStats: [
-    { icon: "nofire", text: "Removes moisture without heating" },
+    { icon: "therm", text: "Removes moisture at low temperature" },
     { icon: "therm", text: "Operates at low temperature" },
     { icon: "drop", text: "Removes moisture below 50% saturation point" },
     { icon: "check", text: "Restores oil to its original properties" },
@@ -1654,7 +1655,7 @@ families[1].layout = {
   about: {
     title: "About the LVDH system",
     paras: [
-      "The Low Vacuum Dehydration & Degassification (LVDH) system is the most effective way to remove moisture, dissolved gases and volatile contaminants from oils without using heat.",
+      "The Low Vacuum Dehydration & Degassification (LVDH) system is the most effective way to remove moisture, dissolved gases and volatile contaminants from oils at low temperature.",
       "The LVDH is the only system which can remove cracked oil, thus restoring oil to its original properties.",
     ],
   },
@@ -1688,9 +1689,9 @@ families[2].layout = {
 families[3].name = "Magnetix Separator";
 families[3].layout = {
   label: "Revolutionizing fluid separation with rare-earth magnet technology",
-  heading: "Magnetix",
+  heading: "<span class=\"notranslate\">Magnetix</span>",
   intro: [
-    "Harnessing the power of rare-earth magnets, our Magnetic Separator offers up to 8 times the magnetic force of conventional ferrite magnets, setting a new standard in fluid separation technology.",
+    "Harnessing the power of rare-earth magnets, our Magnetic Separator offers up to 8 times the magnetic force of conventional ferrite magnets, setting a new standard in ferrous metal removal from fluids.",
   ],
   views: [{ img: "magnetic/magnetix.jpg", caption: "Magnetix Separator" }],
   wide: true,
@@ -1713,7 +1714,7 @@ families[4].layout = {
       key: "particle-counter",
       name: "Laser Particle Counters",
       intro: [
-        "A precision instrument designed to detect and analyse particles in oils, liquids and systems. Based on laser technology — read-out in NAS / ISO / SAE codes.",
+        "A precision instrument designed to detect and analyse particle sizes in oils, liquids and systems. Read-outs in NAS / ISO / SAE codes.",
       ],
       leaflet: "assets/docs/s120-opcom-leaflet.pdf#page=2",
       options: [
@@ -1749,9 +1750,8 @@ families[4].layout = {
       ],
       leaflet: "assets/docs/s120-opcom-leaflet.pdf#page=1",
       options: [
-        "S120 with or without display",
-        "Portable carry case with battery backup",
-        "Printer & IoT interface",
+        "S120 with or without display for direct installation on pressure line with RS 232 / 485 interface",
+        "Portable carry case with battery backup, printer & IoT interface",
       ],
       img: "oiltest/s120-lcd.webp",
       images: [
@@ -1803,6 +1803,7 @@ families[4].layout = {
           "Test oil is of 32cSt / 100 °F (40 °C).",
           "Tested oil temperature is 200 °F (93 °C).",
         ],
+        lead: "This chart shows the deleterious effects of iron, copper and water in oil.",
         caption: "Acid value indicates formation of “sludge” and sticky resinous matter which forms hard deposits on valves, pipes.",
       },
       intro: [
@@ -1823,7 +1824,7 @@ families[5].layout = {
   heading: "Machines <em>from Cleanoil, Canada — for Phosphate Ester</em>",
   intro: [
     "From the first day a lubricant is put into service, it begins to chemically break down — forming acids and varnish that filters cannot remove.",
-    "These systems use patented ion-exchange technology to remove these breakdown products continuously, managing the chemistry of turbine, compressor, hydraulic and EHC fluids — not just the particles.",
+    "These systems use patented ion-exchange technology to remove these breakdown products continuously, managing the chemistry of turbine, compressor, hydraulic and EHC fluids — not just particulate matter.",
   ],
   views: [{ img: "ept/ept-machine.jpg", caption: "EPT Machine" }],
   catalogue: "assets/docs/ept-clean-oil-brochure.pdf",

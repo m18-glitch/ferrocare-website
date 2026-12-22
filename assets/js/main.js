@@ -439,3 +439,21 @@
     });
   });
 })();
+
+/* Language switcher — uses Google's free page translation via the googtrans cookie */
+(function () {
+  var sel = document.getElementById("langSelect");
+  if (!sel) return;
+  var m = document.cookie.match(/(?:^|;\s*)googtrans=\/en\/([^;]+)/);
+  sel.value = m ? decodeURIComponent(m[1]) : "en";
+  if (!sel.value) sel.value = "en";
+  sel.addEventListener("change", function () {
+    var v = sel.value, host = location.hostname, root = host.replace(/^www\./, "");
+    var past = "expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
+    [ "", "; domain=" + host, "; domain=." + root ].forEach(function (d) {
+      document.cookie = "googtrans=; " + past + d;
+      if (v !== "en") document.cookie = "googtrans=/en/" + v + "; path=/" + d;
+    });
+    location.reload();
+  });
+})();

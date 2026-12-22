@@ -69,7 +69,7 @@ export const logo = (href = "index.html") => `
 <a class="logo" href="${href}" aria-label="${company.name} — home">
   ${logoMark(40)}
   <span class="logo__text">
-    <span class="logo__name">Ferrocare</span>
+    <span class="logo__name notranslate">Ferrocare</span>
     <span class="logo__sub">Machines Pvt. Ltd.</span>
   </span>
 </a>`;
@@ -78,7 +78,7 @@ export const footerLogo = () => `
 <a class="logo" href="index.html" aria-label="${company.name} — home">
   <span class="logo__plate">${logoMark(44, "")}</span>
   <span class="logo__text">
-    <span class="logo__name">Ferrocare</span>
+    <span class="logo__name notranslate">Ferrocare</span>
     <span class="logo__sub">Machines Pvt. Ltd.</span>
   </span>
 </a>`;
@@ -328,6 +328,7 @@ export const header = (current = "") => {
     <div class="topbar__list">
       <span class="topbar__item">${icons.pin}Kondhwa Budruk, Pune 411048</span>
       <a class="topbar__item" href="tel:${contact.phoneHref}">${icons.phone}${contact.phoneDisplay}</a>
+      <label class="topbar__item lang notranslate" title="Language">${icons.globe || ""}<span class="sr-only">Language</span><select id="langSelect" aria-label="Choose language"><option value="en">English</option><optgroup label="Indian languages"><option value="hi">हिन्दी (Hindi)</option><option value="mr">मराठी (Marathi)</option><option value="gu">ગુજરાતી (Gujarati)</option><option value="bn">বাংলা (Bengali)</option><option value="ta">தமிழ் (Tamil)</option><option value="te">తెలుగు (Telugu)</option><option value="kn">ಕನ್ನಡ (Kannada)</option><option value="ml">മലയാളം (Malayalam)</option><option value="pa">ਪੰਜਾਬੀ (Punjabi)</option><option value="or">ଓଡ଼ିଆ (Odia)</option><option value="as">অসমীয়া (Assamese)</option><option value="ur">اردو (Urdu)</option></optgroup><optgroup label="International"><option value="ar">العربية (Arabic)</option><option value="ru">Русский (Russian)</option><option value="fr">Français (French)</option><option value="es">Español (Spanish)</option><option value="de">Deutsch (German)</option><option value="ja">日本語 (Japanese)</option><option value="zh-CN">中文 (Chinese)</option></optgroup></select></label>
     </div>
     <div class="topbar__list topbar__list--secondary">
       <span class="topbar__badge"><span class="topbar__dot"></span>Manufacturer &amp; Exporter since 1992</span>
@@ -513,7 +514,10 @@ ${header(current)}
 ${body}
 </main>
 ${footer()}
+<div id="google_translate_element" hidden></div>
 <script src="assets/js/main.js" defer></script>
+<script>function gtInit(){new google.translate.TranslateElement({pageLanguage:"en",autoDisplay:false},"google_translate_element");}</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=gtInit" defer></script>
 </body>
 </html>`;
 

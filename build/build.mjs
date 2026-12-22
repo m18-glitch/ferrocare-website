@@ -620,7 +620,7 @@ ${L.tabs.map((t, i) => `
         </div>
         <ol class="ctab__notes">${t.table.notes.map((n) => `<li>${n}</li>`).join("")}</ol>
       </div>
-      <p class="ctab__cap">${t.table.caption}</p>
+      <div class="ctab__side">${t.table.lead ? `<p class="ctab__lead">${t.table.lead}</p>` : ""}<p class="ctab__cap">${t.table.caption}</p></div>
     </div>
   </section>` : ""}
   ${t.keyStats ? `
@@ -1198,7 +1198,6 @@ ${pageHead({
           <div>
             <h4>Telephone</h4>
             <p><a href="tel:${contact.phoneHref}">${contact.phoneDisplay}</a></p>
-            <p class="muted">Landline ${contact.landlineDisplay}</p>
           </div>
         </div>
         <div class="info-item">
@@ -1206,7 +1205,6 @@ ${pageHead({
           <div>
             <h4>Email</h4>
             <p><a href="mailto:${contact.email}">${contact.email}</a></p>
-            <p><a href="mailto:${contact.emailAlt}">${contact.emailAlt}</a></p>
           </div>
         </div>
         <div class="info-item">
@@ -1275,7 +1273,7 @@ ${pageHead({
           </div>
           <div class="field" style="margin-top:0">
             <label for="f-phone">Phone</label>
-            <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+91">
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="Country code + number">
           </div>
         </div>
 
@@ -1336,6 +1334,80 @@ ${pageHead({
   </div>
 </section>
 
+<!-- ==================== international enquiry form ==================== -->
+<section class="section kstats-band" id="international-enquiry">
+  <div class="wrap wrap--narrow">
+    <form class="form" id="intlForm" data-relay novalidate
+          action="${FORM.endpoint}" method="POST"
+          data-mode="${FORM.mode}"
+          data-recipient="${FORM.recipient}"
+          data-subject="Website enquiry — Ferrocare International" data-reveal>
+      <h3 style="font-size:var(--t-h4)">Ferrocare International enquiry</h3>
+      <p class="muted mt-3" style="font-size:var(--t-sm)">For Nachi special steel bars or hydraulic pumps. Fields marked <span class="accent-text">*</span> are required.</p>
+      <input type="hidden" name="subject" value="Website enquiry — Ferrocare International">
+      <input type="hidden" name="access_key" value="${FORM.accessKey}">
+      <input type="hidden" name="from_name" value="Ferrocare website">
+      <input type="hidden" name="page" value="">
+      <div class="hp" aria-hidden="true">
+        <label for="it-website">Leave this field empty</label>
+        <input id="it-website" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
+      </div>
+
+      <div class="field-row mt-6">
+        <div class="field">
+          <label for="it-name">Name <span class="req">*</span></label>
+          <input id="it-name" name="name" type="text" required autocomplete="name" placeholder="Your full name">
+        </div>
+        <div class="field" style="margin-top:0">
+          <label for="it-company">Company <span class="req">*</span></label>
+          <input id="it-company" name="company" type="text" required autocomplete="organization" placeholder="Organisation">
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="it-email">Email <span class="req">*</span></label>
+          <input id="it-email" name="email" type="email" required autocomplete="email" placeholder="name@company.com">
+        </div>
+        <div class="field" style="margin-top:0">
+          <label for="it-phone">Phone</label>
+          <input id="it-phone" name="phone" type="tel" autocomplete="tel" placeholder="Country code + number">
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="it-city">Location</label>
+          <input id="it-city" name="city" type="text" placeholder="City, country">
+        </div>
+        <div class="field" style="margin-top:0">
+          <label for="it-product">Enquiry for <span class="req">*</span></label>
+          <select id="it-product" name="enquiry_for" required>
+            <option value="">Select…</option>
+            <option>Nachi special steel bars</option>
+            <option>Hydraulic pumps</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="it-msg">Requirement <span class="req">*</span></label>
+        <textarea id="it-msg" name="message" required placeholder="Grade, size and quantity of bars, or pump model, flow and pressure."></textarea>
+      </div>
+
+      <div class="btn-row mt-6">
+        <button class="btn btn--primary btn--lg" type="submit">Send enquiry ${icons.arrow}</button>
+      </div>
+      <div class="form__success" role="status" hidden>
+        <strong>Thank you — your enquiry has been sent.</strong><br>
+        We will reply to the address you gave.
+      </div>
+      <div class="form__error" role="alert" hidden>
+        <strong>That did not send.</strong>
+        <span data-err-detail>Please try again, or email us directly.</span>
+        <a class="btn btn--ghost btn--sm mt-4" data-mailto href="#">Open in your email app instead</a>
+      </div>
+    </form>
+  </div>
+</section>
+
 <!-- ==================== feedback form ==================== -->
 <section class="section" id="feedback">
   <div class="wrap wrap--narrow">
@@ -1372,7 +1444,7 @@ ${pageHead({
         </div>
         <div class="field" style="margin-top:0">
           <label for="fb-phone">Phone</label>
-          <input id="fb-phone" name="phone" type="tel" autocomplete="tel" placeholder="+91">
+          <input id="fb-phone" name="phone" type="tel" autocomplete="tel" placeholder="Country code + number">
         </div>
       </div>
 
@@ -1457,7 +1529,7 @@ ${ctaBand({
   return page({
     title: "Contact — Ferrocare Machines Pvt. Ltd., Kondhwa Budruk, Pune 411048",
     description:
-      "Contact Ferrocare Machines Private Limited: S. No. 32/3/8, Yewlewadi Road, Kondhwa Budruk, Pune 411048, Maharashtra. Phone +91 20 4603 3076. Enquire about oil filtration, electrostatic cleaning and dehydration equipment.",
+      "Contact Ferrocare Machines Private Limited: S. No. 32/3/8, Yewlewadi Road, Kondhwa Budruk, Pune 411048, Maharashtra. Phone +91 96079 74281. Enquire about oil filtration, electrostatic cleaning and dehydration equipment.",
     current: "contact.html",
     canonical: canon("contact.html"),
     body,
@@ -1474,9 +1546,15 @@ const intlPage = (file, crumb, title) => page({
 ${pageHead({
   eyebrow: "Ferrocare International",
   title,
-  lead: "Content coming soon.",
+  lead: "For full product details, visit the NACHI-FUJIKOSHI website.",
   crumbs: file === "international.html" ? [{ label: "Ferrocare International" }] : [{ label: "Ferrocare International", href: "international.html" }, { label: crumb }],
 })}
+<section class="section section--tight">
+  <div class="wrap btn-row">
+    <a class="btn btn--primary btn--lg" href="https://www.nachi-fujikoshi.co.jp/" target="_blank" rel="noopener">Visit nachi-fujikoshi.co.jp ${icons.arrow}</a>
+    <a class="btn btn--ghost btn--lg" href="contact.html#international-enquiry">Send an enquiry</a>
+  </div>
+</section>
 `,
 });
 
