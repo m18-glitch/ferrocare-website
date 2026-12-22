@@ -1,3 +1,4 @@
+const ASSET_V = Date.now().toString(36);
 /* ==========================================================================
    Render layer — layout shell, icons and technical illustrations
    ========================================================================== */
@@ -506,7 +507,7 @@ export const page = ({ title, description, current, body, bodyClass = "", canoni
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.className+=" js";</script>
 <script>try{if(!sessionStorage.getItem("ftLang")){var h=location.hostname,r=h.replace(/^www\./,""),x="googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";document.cookie=x;document.cookie=x+"; domain="+h;document.cookie=x+"; domain=."+r;}}catch(e){}</script>
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=${ASSET_V}">
 </head>
 <body class="${bodyClass}">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -516,7 +517,7 @@ ${body}
 </main>
 ${footer()}
 <div id="google_translate_element" hidden></div>
-<script src="assets/js/main.js" defer></script>
+<script src="assets/js/main.js?v=${ASSET_V}" defer></script>
 <script>function gtInit(){new google.translate.TranslateElement({pageLanguage:"en",autoDisplay:false},"google_translate_element");}</script>
 <script src="https://translate.google.com/translate_a/element.js?cb=gtInit" defer></script>
 </body>
