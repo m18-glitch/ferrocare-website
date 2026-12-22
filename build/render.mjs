@@ -68,7 +68,7 @@ export const logoMark = (size = 40, cls = "logo__img") =>
 export const logo = (href = "index.html") => `
 <a class="logo" href="${href}" aria-label="${company.name} — home">
   ${logoMark(40)}
-  <span class="logo__text">
+  <span class="logo__text notranslate">
     <span class="logo__name notranslate">Ferrocare</span>
     <span class="logo__sub">Machines Pvt. Ltd.</span>
   </span>
@@ -77,7 +77,7 @@ export const logo = (href = "index.html") => `
 export const footerLogo = () => `
 <a class="logo" href="index.html" aria-label="${company.name} — home">
   <span class="logo__plate">${logoMark(44, "")}</span>
-  <span class="logo__text">
+  <span class="logo__text notranslate">
     <span class="logo__name notranslate">Ferrocare</span>
     <span class="logo__sub">Machines Pvt. Ltd.</span>
   </span>
@@ -505,6 +505,7 @@ export const page = ({ title, description, current, body, bodyClass = "", canoni
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.className+=" js";</script>
+<script>try{if(!sessionStorage.getItem("ftLang")){var h=location.hostname,r=h.replace(/^www\./,""),x="googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";document.cookie=x;document.cookie=x+"; domain="+h;document.cookie=x+"; domain=."+r;}}catch(e){}</script>
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body class="${bodyClass}">

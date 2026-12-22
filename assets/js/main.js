@@ -454,6 +454,7 @@
       document.cookie = "googtrans=; " + past + d;
       if (v !== "en") document.cookie = "googtrans=/en/" + v + "; path=/" + d;
     });
+    try { sessionStorage.setItem("ftLang", v); } catch (e) {}
     location.reload();
   });
 })();

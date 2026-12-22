@@ -2559,3 +2559,11 @@ main > section.clients-strip + section { margin-top: 0; }
 body { top: 0 !important; position: static !important; }
 font[style] { background: none !important; box-shadow: none !important; }
 #google_translate_element { display: none; }
+
+/* When a page is machine-translated, keep long words from blowing up headings */
+html.translated-ltr h1, html.translated-rtl h1 { font-size: clamp(1.9rem, 4.2vw, 3.2rem) !important; line-height: 1.25 !important; max-width: none !important; overflow-wrap: anywhere; }
+html.translated-ltr h2, html.translated-rtl h2 { font-size: clamp(1.5rem, 3vw, 2.3rem) !important; line-height: 1.3 !important; overflow-wrap: anywhere; }
+html.translated-ltr .hero h1 em, html.translated-rtl .hero h1 em { display: inline; }
+html.translated-ltr .topbar__badge, html.translated-rtl .topbar__badge { display: none; }
+html.translated-ltr .nav, html.translated-rtl .nav { font-size: .92em; }
+html.translated-ltr body, html.translated-rtl body { overflow-wrap: anywhere; }
