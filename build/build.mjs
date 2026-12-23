@@ -1560,11 +1560,11 @@ ${pageHead({
 
 const INTL_ABOUT = {
   title: "NACHI, Japan – For high&#8209;speed, high&#8209;alloy &amp; stainless steels.",
-  intro: "NACHI - FUJIKOSHI CORP. is one of Japan's most respected manufacturers of High Speed Steels, Special Steels, Alloy Steel, Cutting Tools, Hydraulic Equipment, Bearings and Machines with an employee strength exceeding 3,000 and Turnover exceeding US$ 1 billion & manufacturing facilities in Japan, Taiwan, Brazil, Spain and the USA. NACHI has pioneered and patented a process of continuous heat treatment of steel bars.",
+  intro: "NACHI - FUJIKOSHI CORP. is one of Japan's most respected manufacturers of High Speed Steels, Special Steels, Alloy Steel, Cutting Tools, Hydraulic Equipment, Bearings and Machines with an employee strength exceeding 3,000 and Turnover exceeding US$ 1 billion Its High Speed Steels are manufactured in Japan. NACHI has pioneered and patented a process of continuous heat treatment of steel bars.",
   blocks: [
     { icon: "factory", lead: "Conventional methods like salt bath and vacuum no longer meet the demands of:", items: ["Pollution control", "Congenial work environment", "No deformation", "Labour cost reduction", "Consistent quality."] },
-    { icon: "award", lead: "NACHI is the first company in the world to offer:", items: ["Hardened High Speed Steels from 0.3 mm dia. rounds and flats in 2000 mm lengths in M2 / M35 / M42 & ASP grades.", "Carbide wires … including the thinnest … 0.04mm dia."] },
-    { icon: "wrench", lead: "Applications include:", items: ["Cutting tools, piercing punches, ejector pins, knives.", "Vanes for hydraulic vane pumps and rotary refrigeration compressors.", "Surgical drills for hardened SS materials.", "Dot pins of dot matrix print heads, EDM Wires for Carbide wires."] },
+    { icon: "award", lead: "NACHI is the first company in the world to offer:", items: ["Hardened High Speed Steels from 0.3 mm dia. rounds and flats in 2000 mm lengths in M2 / M35 / M42 & ASP grades."] },
+    { icon: "wrench", lead: "Applications include:", items: ["Cutting tools, piercing punches, ejector pins, knives.", "Vanes for hydraulic vane pumps and rotary refrigeration compressors.", "Surgical drills for hardened SS materials.", "Dot pins of dot matrix print heads."] },
   ],
 };
 const intlAbout = () => page({
@@ -1603,7 +1603,7 @@ const intlAbout = () => page({
 
 const intlNachi = () => page({
   title: "NACHI Hardened High Speed Steel Bars | Ferrocare International",
-  description: "NACHI hardened high speed steel bars — Pre-Harden and Micron-Hard steel bars from NACHI-FUJIKOSHI, Japan, through Ferrocare International, official distribution partner for India.",
+  description: "NACHI hardened high speed steel bars — Pre-Harden steel bars from NACHI-FUJIKOSHI, Japan, through Ferrocare International, official distribution partner for India.",
   current: "international-nachi-steels.html",
   canonical: canon("international-nachi-steels.html"),
   body: `
@@ -1647,7 +1647,7 @@ const intlNachi = () => page({
     <span class="nabout__globe" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="24" cy="24" r="18"/><ellipse class="spin-x" cx="24" cy="24" rx="8" ry="18"/><path d="M6 24h36M9 15h30M9 33h30M24 6v36"/></svg></span>
     <div>
       <h2>About NACHI</h2>
-      <p class="lead mt-5">NACHI-FUJIKOSHI CORP., Japan is one of the world's most respected manufacturers of High Speed Steels, Special Steels and Alloy Steels with state-of-the-art manufacturing facilities in Japan, Taiwan, Brazil, Spain and the USA.</p>
+      <p class="lead mt-5">NACHI-FUJIKOSHI CORP., Japan is one of the world's most respected manufacturers of High Speed Steels, with its state-of-the-art manufacturing facility in Japan.</p>
       <p class="lead mt-4">NACHI has pioneered and patented a process of continuous heat treatment of steel bar as it is drawn. This allows the production of bars upto 2 meters length with guaranteed straightness, hardness, ovality and micro-structure. Sizes upto 2 mm are in h8 tolerance in precision bright condition.</p>
     </div>
   </div>
@@ -1660,7 +1660,6 @@ const intlNachi = () => page({
       <div class="range mt-6">
         ${[
           ["Pre-Harden Steel Bars", "nachi/pre-harden.jpg", "assets/docs/nachi-pre-harden.pdf"],
-          ["Micron-Hard Steel Bars", "nachi/micron-hard.jpg", "assets/docs/nachi-micron-hard.pdf"],
         ].map(([n, im, pdf]) => `
         <a class="range__card" href="${pdf}" target="_blank" rel="noopener">
           <span class="range__img"><img src="assets/img/${im}" alt="${n}" loading="lazy"></span>
@@ -1672,7 +1671,7 @@ const intlNachi = () => page({
     <div class="apps" data-reveal data-delay="2">
       <h3 class="apps__title">Applications</h3>
       <ul class="apps__list apps__list--one">
-        ${["Cutting tools, piercing punches, ejector pins, knives", "Vanes for hydraulic vane pumps and rotary refrigeration compressors", "Surgical drills for hardened SS materials", "Dot pins of dot matrix print heads", "EDM wires for carbide wires"].map((a) => `<li><span class="apps__ico">${PICON.check}</span>${a}</li>`).join("")}
+        ${["Cutting tools, piercing punches, ejector pins, knives", "Vanes for hydraulic vane pumps and rotary refrigeration compressors", "Surgical drills for hardened SS materials", "Dot pins of dot matrix print heads"].map((a) => `<li><span class="apps__ico">${PICON.check}</span>${a}</li>`).join("")}
       </ul>
     </div>
   </div>
